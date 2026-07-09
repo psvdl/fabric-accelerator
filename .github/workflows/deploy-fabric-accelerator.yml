@@ -7,7 +7,7 @@ env:
   FABRIC_CAPACITY_ADMIN_ID: a2632ca4-a7a9-48f6-918c-5aad31223619
   RESOURCE_GROUP: rg-fabric-accelerator
   WORKSPACE_NAME: dl-dev-aue-fdp-ws
-  WORKSPACE_ADMIN_ID: e9a33b22-2608-4d46-bedc-7ddd1fe48007
+  WORKSPACE_ADMIN_ID: ae6d78b7-2a52-4bc4-bc64-96c674cd2db0
   WORKSPACE_ADMIN_TYPE: user # valid values: user, group
   FABRIC_SQL_DB_NAME: controldb
   BRONZE_LH: lh_bronze
