@@ -13,7 +13,7 @@ env:
   BRONZE_LH: lh_bronze
   SILVER_LH: lh_silver
   GOLD_DW: wh_gold
-  WIDE_WORLD_IMPORTERS_CONNECTION_ID: d1db8480-9daa-445e-a982-6190a00e2db3
+  WIDE_WORLD_IMPORTERS_CONNECTION_ID: 635cc129-6a5e-4de1-85ca-a239fe3edb50
 
 jobs:
   deploy-fabric-accelerator:
